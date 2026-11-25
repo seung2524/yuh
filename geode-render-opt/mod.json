@@ -1,0 +1,50 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"android": "2.2074",
+		"win": "2.2074"
+	},
+	"id": "seung2524.mobile-render-opt",
+	"name": "Mobile Render Optimizer",
+	"version": "v1.0.0",
+	"developer": "seung2524",
+	"description": "Reduces particles, trails and detail in levels to improve FPS on low-end phones.",
+	"settings": {
+		"force-ldm": {
+			"type": "bool",
+			"name": "Force Low Detail Mode",
+			"description": "Turns on Low Detail Mode for every level that supports it (your per-level choice is restored when you leave).",
+			"default": true
+		},
+		"disable-particles": {
+			"type": "bool",
+			"name": "Disable particles",
+			"description": "Hides all particle effects inside levels.",
+			"default": false
+		},
+		"particle-limit": {
+			"type": "int",
+			"name": "Particles per emitter",
+			"description": "Maximum live particles per emitter inside levels. 0 = no limit.",
+			"default": 30,
+			"min": 0,
+			"max": 500,
+			"control": { "slider": true, "arrows": true, "big-arrows": true, "arrow-step": 5, "big-arrow-step": 50 }
+		},
+		"hide-trail": {
+			"type": "bool",
+			"name": "Hide player trail",
+			"description": "Stops drawing the player's motion streak trail.",
+			"default": false
+		},
+		"fps-cap": {
+			"type": "int",
+			"name": "FPS cap in levels",
+			"description": "Frame rate used while playing a level. 0 = leave the game's setting alone. Lower values save battery and heat.",
+			"default": 0,
+			"min": 0,
+			"max": 240,
+			"control": { "slider": true, "arrows": true, "arrow-step": 10 }
+		}
+	}
+}
