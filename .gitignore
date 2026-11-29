@@ -6,3 +6,4 @@ local.properties
 .kotlin/
 tools/js-test/node_modules/
 TvAccountManager-debug.apk
+MirrorTwitter-debug.apk

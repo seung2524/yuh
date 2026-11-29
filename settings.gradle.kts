@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "TvAccountManager"
 include(":app")
+include(":mirror")
